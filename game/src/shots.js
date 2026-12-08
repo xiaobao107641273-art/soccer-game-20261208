@@ -97,15 +97,16 @@ export function stageShot(name, world, input) {
       if (world.ball.owner) break;
     }
     // Freeze the frame just as the keeper smothers the shot. Whatever the
-    // live simulation did (a goal, a deflection), the frame is the save.
+    // live simulation did (a goal, a deflection), the frame is the save:
+    // the keeper down on the ball, at his own gloves.
     world.phase = 'play';
     world.phaseTimer = 0;
     world.banner = '';
     world.bannerTimer = 0;
     world.score.home = 1;
     world.score.away = 0;
-    world.ball.x = PITCH.x + 68;
-    world.ball.y = PITCH_CY + 3;
+    world.ball.x = gk.x + 18;
+    world.ball.y = gk.y - 14;
     world.ball.z = 6;
     world.ball.vx = 0;
     world.ball.vy = 0;
