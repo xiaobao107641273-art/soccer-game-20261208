@@ -1,5 +1,9 @@
 # Dusk Derby Soccer
 
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/xiaobao107641273-art/soccer-game-20261208/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/xiaobao107641273-art/soccer-game-20261208/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
 A complete, original 5-a-side soccer game for the make.fun "Make the best soccer game" bounty. Pure HTML5 Canvas, static files only, zero network requests, WebAudio-synthesised sounds.
 
 **The match:** Ember Foxes (crimson) vs Harbor Gulls (azure) in the Ember Cup Final — a 3-minute match (two 90-second halves, sides swap at half-time) under floodlights at dusk, in front of a bobbing crowd.
